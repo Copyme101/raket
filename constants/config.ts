@@ -9,4 +9,4 @@
  * Backend secrets (MONGODB_URI, JWT_SECRET, PORT) live in backend/.env
  *only - never hardcode them here or commit them anywhere in this file.
  */
-export const API_BASE = "http://10.61.81.67:5000/api";
+export const API_BASE = "http://192.168.1.5:5000/api";
